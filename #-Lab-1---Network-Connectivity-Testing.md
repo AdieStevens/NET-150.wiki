@@ -1,4 +1,3 @@
-# Lab 1 - Network Connectivity Testing 
 
 We learned the following in this lab 
 
