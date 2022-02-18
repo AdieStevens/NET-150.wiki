@@ -2,8 +2,6 @@
 * [[ Intro to Networking ]] 
 * [[ Creating and Observing LANs ]] 
 * [[ Local Area Network ]] 
-* [[ Module 4 ]] 
-* [[ Module 5 ]] 
 # LABS 
 * [[ # Lab 1 Network Connectivity Testing ]] 
 * [[ Lab 2 1: Intro to Packet Tracer and Deploying Pinging Devices ]] 
