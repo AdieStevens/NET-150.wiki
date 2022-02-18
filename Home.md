@@ -1,7 +1,7 @@
 # Lecture Notes 
 * [[ Intro to Networking ]] 
 * [[ Creating and Observing LANs ]] 
-* [[ Module 3 ]] 
+* [[ Local Area Network ]] 
 * [[ Module 4 ]] 
 * [[ Module 5 ]] 
 # LABS 
