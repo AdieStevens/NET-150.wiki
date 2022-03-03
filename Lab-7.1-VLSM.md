@@ -18,4 +18,5 @@ North American Divisions
 # Key Concepts Of Deliverable 2 & 3 
 * Now this was part was just a matter of plugging in IPs in the networks they needed to go, sense this was a big network it did take some time, however, I just went over it slowly checking my addresses and gateways making sure they matched 
 * The only tricky part of this one was trying to ping another device that was in a different division, in order to do this I had to communicate from one router to another. 
-* Talking more about this in next class so I will come back and put a more detailed description of what I did in here
+* This I went to one of the Champlain's Tutor session in Joyce 310 and I actually did not use RUN, instead I used static
+* In static you have to tell the router where this information is being transferred to which is just the IP of the other router, then you have to plug in what network you are trying to connect with, so in North America Router I plugged in the Engineering and Manufacturing networks and subnet mask. Then for Mumbai Division I did the same thing only plugged in sales, accounting and HR's network ids plus there subnet mask.
