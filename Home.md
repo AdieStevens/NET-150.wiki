@@ -14,4 +14,4 @@
 * [[ Lab 6 2 Classful Subnetting ]] 
 * [[ Lab 7.1 VLSM ]] 
 * [[ Lab 9.1 Static Routing]]
-
+* [[ Lab 9.2 Static Routing II]] 
