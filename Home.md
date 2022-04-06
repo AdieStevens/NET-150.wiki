@@ -3,6 +3,7 @@
 * [[ Creating and Observing LANs ]] 
 * [[ Local Area Network ]] 
 * [[ Static and Dynamic Routing ]] 
+* [[ VLANs ]] 
 # LABS 
 * [[ # Lab 1 Network Connectivity Testing ]] 
 * [[ Lab 2 1: Intro to Packet Tracer and Deploying Pinging Devices ]] 
