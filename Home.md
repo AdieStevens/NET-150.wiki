@@ -19,3 +19,4 @@
 * [[ Lab 9.2 Static Routing II]]
 * [[ Lab 10.1 RIP Routing ]] 
 * [[ Lab 11.1 VLANs ]] 
+* [[ Lab 12.2 Building WLAN ]] 
